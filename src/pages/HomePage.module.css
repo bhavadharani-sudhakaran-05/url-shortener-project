@@ -1,0 +1,43 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0F172A 0%, #1a1f3a 50%, #1E293B 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(124, 58, 237, 0.2);
+}
+
+.hero {
+  flex: 1;
+}
+
+.features {
+  position: relative;
+  z-index: 10;
+}
+
+.cta {
+  position: relative;
+  z-index: 10;
+}
+
+.footer {
+  background: rgba(30, 41, 59, 0.5);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(124, 58, 237, 0.2);
+  position: relative;
+  z-index: 10;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0;
+  }
+}
